@@ -1,0 +1,5 @@
+The flow of this wireshark is:
+1. Initial connection to ACS: send 0 BOOTSTRAP + 1 BOOT
+2. Get paramater value: Device.ManagementServer.Password
+3. Set paramater: Device.ManagementServer.PeriodicInformInterval to 200
+4. Periodic inform
